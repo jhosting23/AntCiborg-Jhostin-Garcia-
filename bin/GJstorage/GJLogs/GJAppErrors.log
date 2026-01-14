@@ -1,0 +1,1 @@
+[ PatException | GJAlimentoTipoDAO.readAll | 2026-01-13 20:50:12 ]  ❱ [SQLITE_ERROR] SQL error or missing database (no such column: Estado)
